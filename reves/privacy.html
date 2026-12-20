@@ -37,7 +37,7 @@
 <!-- ═══ FRANÇAIS ═══ -->
 <div class="section-fr">
   <h1>Politique de confidentialité</h1>
-  <p><em>Rêves — Interprétation</em> &nbsp;·&nbsp; Dernière mise à jour : juin 2026</p>
+  <p><em>Rêves — Interprétation</em> &nbsp;·&nbsp; Dernière mise à jour : décembre 2026</p>
 
   <h2>1. Données stockées sur votre appareil</h2>
   <p>L'application stocke localement sur votre appareil :</p>
@@ -47,17 +47,21 @@
     <li>Les images générées associées à vos rêves</li>
     <li>Vos préférences (langue, genre de profil, heure de rappel)</li>
   </ul>
-  <p>Ces données ne quittent pas votre appareil, sauf lors des appels aux services tiers décrits ci-dessous.</p>
+  <p>Ces données restent sur votre appareil, sauf dans les cas décrits ci-dessous. Si la sauvegarde Android est activée sur votre téléphone, une copie de votre journal est aussi enregistrée dans votre propre compte Google.</p>
 
-  <h2>2. Services tiers utilisés</h2>
+  <h2>2. Données envoyées hors de votre appareil</h2>
   <ul>
-    <li><strong>Google Gemini API</strong> — Le texte de vos rêves est envoyé à l'API Gemini (Google) pour générer des interprétations et des descriptions d'images. Google applique sa propre politique de confidentialité.</li>
-    <li><strong>Pollinations.ai</strong> — Un prompt textuel (sans données personnelles identifiables) est envoyé à Pollinations.ai pour générer des illustrations. Aucune donnée de votre journal n'est transmise directement.</li>
-    <li><strong>Google Play Billing</strong> — Les abonnements premium sont gérés par Google Play. Aucune information bancaire ne transite par l'application.</li>
+    <li><strong>Texte de vos rêves</strong> — Seulement quand vous demandez une interprétation ou une illustration, le texte du rêve passe par notre serveur, qui ne l'enregistre pas, puis est envoyé à l'API Gemini de Google. Google conserve les demandes et les réponses jusqu'à 55 jours, pour détecter les abus.</li>
+    <li><strong>Genre du profil</strong> — Si vous l'avez renseigné, il est ajouté à la demande d'illustration, pour que le personnage vous ressemble. Vous pouvez choisir « Neutre ».</li>
+    <li><strong>Illustrations</strong> — La description de la scène est envoyée à Google. Si Google ne répond pas, elle est envoyée à Cloudflare, qui déclare ne conserver ni la description ni l'image. Les versions de l'application antérieures à la version 10 peuvent aussi l'envoyer à Pollinations.ai.</li>
+    <li><strong>Rapports de plantage</strong> — Si l'application s'arrête brutalement, Firebase Crashlytics (Google) reçoit un rapport technique : modèle du téléphone, version d'Android, endroit de l'erreur et identifiant d'installation. Cet identifiant ne contient ni votre nom ni votre adresse. Les rapports ne contiennent pas le texte de vos rêves et sont conservés 90 jours.</li>
+    <li><strong>Dictée vocale</strong> — La voix est transcrite par le service de reconnaissance vocale de votre téléphone, selon ses propres règles. L'application ne garde aucun enregistrement audio.</li>
+    <li><strong>Abonnement</strong> — Il est géré par Google Play. Aucune information bancaire ne transite par l'application.</li>
   </ul>
+  <p>Les échanges avec ces services sont chiffrés.</p>
 
-  <h2>3. Aucune collecte ni revente</h2>
-  <p>Nous ne collectons, ne stockons sur nos serveurs, ni ne revendons aucune de vos données personnelles. Nous n'avons pas accès à votre journal de rêves.</p>
+  <h2>3. Ce que nous ne faisons pas</h2>
+  <p>Nous n'avons pas accès à votre journal, nous n'enregistrons pas vos rêves sur notre serveur et nous ne vendons aucune donnée. L'application ne contient pas de publicité.</p>
 
   <h2>4. Permissions demandées</h2>
   <ul>
@@ -73,7 +77,7 @@
 <!-- ═══ ENGLISH ═══ -->
 <div class="section-en">
   <h1>Privacy Policy</h1>
-  <p><em>Dreams — Interpretation</em> &nbsp;·&nbsp; Last updated: June 2026</p>
+  <p><em>Dreams — Interpretation</em> &nbsp;·&nbsp; Last updated: December 2026</p>
 
   <h2>1. Data stored on your device</h2>
   <p>The app stores locally on your device:</p>
@@ -83,17 +87,21 @@
     <li>AI-generated images linked to your dreams</li>
     <li>Your preferences (language, profile gender, reminder time)</li>
   </ul>
-  <p>This data does not leave your device, except when calling the third-party services described below.</p>
+  <p>This data stays on your device, except in the cases described below. If Android backup is enabled on your phone, a copy of your journal is also saved to your own Google account.</p>
 
-  <h2>2. Third-party services</h2>
+  <h2>2. Data sent from your device</h2>
   <ul>
-    <li><strong>Google Gemini API</strong> — Your dream text is sent to the Gemini API (Google) to generate interpretations and image descriptions. Google applies its own privacy policy.</li>
-    <li><strong>Pollinations.ai</strong> — A text prompt (containing no directly identifiable personal data) is sent to Pollinations.ai to generate illustrations. Your raw journal content is not transmitted directly.</li>
-    <li><strong>Google Play Billing</strong> — Premium subscriptions are managed by Google Play. No payment information passes through the app.</li>
+    <li><strong>Your dream text</strong> — Only when you ask for an interpretation or an illustration, the dream text goes through our server, which does not store it, and is then sent to Google's Gemini API. Google keeps requests and responses for up to 55 days to detect abuse.</li>
+    <li><strong>Profile gender</strong> — If you provided it, it is added to the illustration request so that the character looks like you. You can choose "Neutral".</li>
+    <li><strong>Illustrations</strong> — The scene description is sent to Google. If Google does not respond, it is sent to Cloudflare, which states that it keeps neither the description nor the image. App versions earlier than version 10 may also send it to Pollinations.ai.</li>
+    <li><strong>Crash reports</strong> — If the app crashes, Firebase Crashlytics (Google) receives a technical report: phone model, Android version, location of the error and an installation identifier. This identifier contains neither your name nor your address. Reports do not contain your dream text and are kept for 90 days.</li>
+    <li><strong>Voice input</strong> — Your voice is transcribed by your phone's speech recognition service, under its own rules. The app keeps no audio recording.</li>
+    <li><strong>Subscription</strong> — Managed by Google Play. No payment information passes through the app.</li>
   </ul>
+  <p>Communication with these services is encrypted.</p>
 
-  <h2>3. No collection or resale</h2>
-  <p>We do not collect, store on our servers, or sell any of your personal data. We have no access to your dream journal.</p>
+  <h2>3. What we do not do</h2>
+  <p>We have no access to your journal, we do not store your dreams on our server and we do not sell any data. The app contains no advertising.</p>
 
   <h2>4. Permissions requested</h2>
   <ul>
